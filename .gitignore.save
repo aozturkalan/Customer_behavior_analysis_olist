@@ -1,0 +1,28 @@
+# Ignore Python bytecode files and caches
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+venv/
+env/
+.env
+.customerenv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files (macOS)
+.DS_Store
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore large raw data files not tracked in Git
+raw_data/olist_geolocation_dataset.csv
+
+# Optional: ignore all raw data files if needed
+# raw_data/*.csv
+
+# Ignore compiled files
+*.pyc
+
